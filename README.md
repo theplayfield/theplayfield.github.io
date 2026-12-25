@@ -2,8 +2,8 @@
 <html>
 <body>
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+<h1>Topperz Pinball Club</h1>
+<p> For the Gays and Theys </p>
 
-</body>
+</ We are a Brooklyn-Based queer pinball club dedicated to making friends & balling out while uplifting the LGBTQIA+ community through events and fundrraising!>
 </html>
